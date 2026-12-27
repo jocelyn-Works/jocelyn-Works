@@ -1,51 +1,72 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <img src="./assets/banner-light.svg" width="100%" alt="Jocelyn Grelier — Développeur Full Stack">
-  </picture>
-
-  <br><br>
-
-  [![Portfolio](https://img.shields.io/badge/Portfolio-191919?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.jocelyn-grelier.com)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-2147AD?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jocelyn-grelier-dev)
-  [![Contact](https://img.shields.io/badge/Contact-F04A27?style=for-the-badge&logo=gmail&logoColor=white)](mailto:grelierjocelyn@gmail.com)
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img src="./assets/banner-light.svg" alt="Jocelyn Grelier — Développeur Full Stack"></picture>
+<p>
+<a href="https://www.jocelyn-grelier.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg"><img src="./assets/portfolio-light.svg" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/jocelyn-grelier-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg"><img src="./assets/linkedin-light.svg" alt="LinkedIn"></picture></a>
+<a href="mailto:grelierjocelyn@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-dark.svg"><img src="./assets/contact-light.svg" alt="Contact"></picture></a>
+</p>
 </div>
 
-## 01 — À propos
+## Du design à l’architecture logicielle.
 
-Je conçois et développe des applications web en associant créativité, rigueur technique et expérience utilisateur. De l'interface à la mise en production, je privilégie des solutions utiles, maintenables et sécurisées.
+Je conçois des applications web en associant créativité, rigueur technique et expérience utilisateur. De l’interface à la mise en production, je privilégie des solutions utiles, maintenables et sécurisées.
 
-## 02 — Mon environnement technique
+## Mon environnement technique
 
-**Backend & API**
+**01 / Backend & API**
 
-![Backend](https://skillicons.dev/icons?i=php,symfony,nodejs,express&theme=dark)
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-php-dark.svg"><img src="./assets/tech-php-light.svg" alt="PHP"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-symfony-dark.svg"><img src="./assets/tech-symfony-light.svg" alt="Symfony"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-nodejs-dark.svg"><img src="./assets/tech-nodejs-light.svg" alt="Node.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-express-dark.svg"><img src="./assets/tech-express-light.svg" alt="Express"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-api-platform-dark.svg"><img src="./assets/tech-api-platform-light.svg" alt="API Platform"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-doctrine-dark.svg"><img src="./assets/tech-doctrine-light.svg" alt="Doctrine"></picture>
+</p>
 
-API Platform · Doctrine ORM · API REST · Symfony Messenger
+**02 / Frontend**
 
-**Frontend**
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-react-dark.svg"><img src="./assets/tech-react-light.svg" alt="React"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-vuejs-dark.svg"><img src="./assets/tech-vuejs-light.svg" alt="Vue.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-typescript-dark.svg"><img src="./assets/tech-typescript-light.svg" alt="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-javascript-dark.svg"><img src="./assets/tech-javascript-light.svg" alt="JavaScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-tailwind-css-dark.svg"><img src="./assets/tech-tailwind-css-light.svg" alt="Tailwind CSS"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-gsap-dark.svg"><img src="./assets/tech-gsap-light.svg" alt="GSAP"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-vite-dark.svg"><img src="./assets/tech-vite-light.svg" alt="Vite"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-twig-dark.svg"><img src="./assets/tech-twig-light.svg" alt="Twig"></picture>
+</p>
 
-![Frontend](https://skillicons.dev/icons?i=react,vue,ts,js,html,css,tailwind,vite&theme=dark)
+**03 / Bases de données**
 
-GSAP · Twig · Responsive Design · PWA
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-postgresql-dark.svg"><img src="./assets/tech-postgresql-light.svg" alt="PostgreSQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-mysql-dark.svg"><img src="./assets/tech-mysql-light.svg" alt="MySQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-mongodb-dark.svg"><img src="./assets/tech-mongodb-light.svg" alt="MongoDB"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-s3-dark.svg"><img src="./assets/tech-s3-light.svg" alt="S3"></picture>
+</p>
 
-**Bases de données & stockage**
+**04 / Infrastructure**
 
-![Data](https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark)
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-docker-dark.svg"><img src="./assets/tech-docker-light.svg" alt="Docker"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-nginx-dark.svg"><img src="./assets/tech-nginx-light.svg" alt="Nginx"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-linux-dark.svg"><img src="./assets/tech-linux-light.svg" alt="Linux"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-git-dark.svg"><img src="./assets/tech-git-light.svg" alt="Git"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-github-dark.svg"><img src="./assets/tech-github-light.svg" alt="GitHub"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-php-fpm-dark.svg"><img src="./assets/tech-php-fpm-light.svg" alt="PHP-FPM"></picture>
+</p>
 
-PostgreSQL · MySQL · MongoDB · Stockage S3
+**05 / Design & outils**
 
-**Infrastructure & DevOps**
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-figma-dark.svg"><img src="./assets/tech-figma-light.svg" alt="Figma"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-illustrator-dark.svg"><img src="./assets/tech-illustrator-light.svg" alt="Illustrator"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-vs-code-dark.svg"><img src="./assets/tech-vs-code-light.svg" alt="VS Code"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-postman-dark.svg"><img src="./assets/tech-postman-light.svg" alt="Postman"></picture>
+</p>
 
-![DevOps](https://skillicons.dev/icons?i=docker,nginx,linux,bash,git,github&theme=dark)
-
-Docker Compose · PHP-FPM · HTTPS
-
-**Design & outils**
-
-![Outils](https://skillicons.dev/icons?i=figma,ai,vscode,postman&theme=dark)
-
-## 03 — Contributions publiques
+## Contributions publiques
 
 [Consulter mon activité GitHub](https://github.com/jocelyn-Works?tab=overview)
 
