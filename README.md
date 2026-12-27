@@ -7,11 +7,11 @@
 </p>
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg"><img src="./assets/about-light.svg" alt="01 — Du design à l’architecture logicielle" width="100%"></picture>
+<!-- <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg"><img src="./assets/about-light.svg" alt="01 — Du design à l’architecture logicielle" width="100%"></picture>
 
-<!-- Je conçois et développe des applications web en associant créativité, rigueur technique et expérience utilisateur. De l’interface à la mise en production, je privilégie des solutions utiles, maintenables et sécurisées. -->
+Je conçois et développe des applications web en associant créativité, rigueur technique et expérience utilisateur. De l’interface à la mise en production, je privilégie des solutions utiles, maintenables et sécurisées.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img src="./assets/stack-light.svg" alt="02 — Mon environnement technique" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img src="./assets/stack-light.svg" alt="02 — Mon environnement technique" width="100%"></picture> -->
 
 **Backend & API**
 
