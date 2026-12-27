@@ -1,1 +1,4 @@
-Copier README.md, assets/ et .github/ à la racine du dépôt. Les anciens assets/tech-*.svg peuvent être supprimés. Lancer le workflow Contributions animées puis décommenter le bloc dans README.md. Les icônes Skill Icons nécessitent un accès au service externe.
+Le profil utilise uniquement des SVG locaux dans assets/ et aucune icône externe.
+
+Le workflow .github/workflows/snake.yml génère les animations dans la branche output.
+Il peut être lancé manuellement depuis l’onglet Actions puis s’exécute automatiquement chaque jour.
