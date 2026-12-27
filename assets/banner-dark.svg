@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-label="Jocelyn Grelier — Développeur Full Stack"><rect width="900" height="270" rx="18" fill="#161B22"/><circle cx="855" cy="15" r="85" fill="#F04A27"/><rect x="30" y="35" width="205" height="200" rx="14" fill="#F7F4EC"/><svg x="49" y="60" width="167" height="150" viewBox="0 -5 186 150">
+  <title>Jocelyn Grelier</title>
+  <g id="monogram" fill="#191919">
+    <path id="letter-j" d="M25 51 C36 51 50 48 62 44 L62 94 C62 117 50 131 28 131 C13 131 4 123 4 112 C4 104 9 98 17 98 C25 98 30 103 30 110 C30 118 23 119 23 122 C23 124 25 125 29 125 C37 125 39 118 39 104 L39 68 C39 61 36 58 25 57 Z"/>
+    <path id="letter-g" transform="translate(2 0)" d="M151 23 L153 56 L146 57 C140 42 129 31 117 31 C101 31 95 47 95 69 C95 96 104 109 118 109 C125 109 131 106 131 99 L131 85 Q131 77 115 77 L115 70 L169 70 L169 77 Q157 77 157 85 L157 108 C146 108 136 117 115 117 C85 117 66 99 66 71 C66 42 88 23 116 23 C128 23 136 28 141 28 Q144 28 146 23 Z"/>
+  </g>
+  <circle id="sun" cx="50" cy="24" r="15" fill="#F04A27"/>
+  <g id="ink-rays" fill="#191919">
+    <path d="M25 19 Q24 21 22 20 L8 15 Q5 14 6 11 Q7 9 10 10 L24 17 Q26 18 25 19Z"/>
+    <path d="M32 10 Q30 11 29 10 L23 5 Q21 3 23 1 Q25 0 27 2 L32 8 Q33 9 32 10Z"/>
+    <path d="M24 28 Q25 30 23 31 L13 35 Q10 36 9 33 Q8 31 11 30 L22 27 Q24 26 24 28Z"/>
+  </g>
+  <path id="brush" fill="#2147AD" d="M65 131 Q94 121 150 122 L147 123 Q165 122 180 126 Q166 126 152 127 L165 128 Q107 128 67 138 Q63 138 62 135 Q62 132 65 131Z"/>
+</svg><g fill="#F7F4EC"><text x="270" y="60" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">DESIGN &amp; DEVELOPMENT</text><text x="267" y="121" font-family="Georgia,serif" font-weight="bold" font-size="47">Jocelyn Grelier.</text><text x="270" y="160" font-family="Arial,sans-serif" font-size="23" fill="#9CB5FF">Développeur Full Stack</text><text x="270" y="194" font-family="Arial,sans-serif" font-size="15">Concevoir. Développer. Créer.</text></g><path d="M270 224 Q530 210 850 226" fill="none" stroke="#F04A27" stroke-width="3" stroke-linecap="round"/></svg>
